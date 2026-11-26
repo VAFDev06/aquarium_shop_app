@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Midori</string>
+    <string name="hello_blank_fragment">Xin chào</string>
+    <string name="label_hotel">Khách sạn</string>
+    <string name="label_room_number">Số phòng</string>
+    <string name="label_guest_name">Tên khách</string>
+    <string name="label_guest_phone">Số điện thoại</string>
+    <string name="label_save">Lưu</string>
+    <string name="label_cancel">Hủy</string>
+    <string name="label_order_id">Mã đơn hàng</string>
+    <string name="label_total">Tổng tiền</string>
+    <string name="label_status">Trạng thái</string>
+    <string name="label_pending">Đang chờ</string>
+    <string name="label_confirmed">Đã xác nhận</string>
+    <string name="label_shipping">Đang giao</string>
+    <string name="label_preparing">Đang chuẩn bị</string>
+    <string name="label_delivering">Đang giao</string>
+    <string name="label_delivered">Đã giao</string>
+    <string name="label_delivered_reception">Đã giao quầy lễ tân</string>
+    <string name="label_completed">Đã hoàn thành</string>
+    <string name="label_cancelled">Đã hủy</string>
+    <string name="label_logout">Đăng xuất</string>
+    <string name="label_profile">Hồ sơ</string>
+    <string name="label_language">Ngôn ngữ</string>
+    <string name="label_staff_orders">Đơn hàng Staff</string>
+    <string name="label_staff_dashboard">Thao tác Nhân viên</string>
+    <string name="label_claim_order">Nhận đơn</string>
+    <string name="label_start_preparing">Bắt đầu chuẩn bị</string>
+    <string name="label_ai_scan">Quét AI</string>
+    <string name="label_order_items">Danh sách món</string>
+    <string name="label_all_orders">Tất cả đơn hàng</string>
+    <string name="label_my_orders">Đơn của tôi</string>
+    <string name="label_new_orders">Đơn mới</string>
+    <string name="label_admin_dashboard">Quản trị Hệ thống</string>
+    <string name="greeting_staff">Xin chào, %1$s</string>
+    <string name="msg_no_orders">Không có đơn hàng</string>
+    <string name="msg_loading">Đang tải...</string>
+    <string name="msg_error">Có lỗi xảy ra</string>
+    <string name="msg_recognizing">AI đang nhận diện sản phẩm...</string>
+    <string name="msg_no_product_found">Không tìm thấy sản phẩm phù hợp</string>
+</resources>

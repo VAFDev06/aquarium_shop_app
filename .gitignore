@@ -1,0 +1,58 @@
+# ==========================================
+# Root .gitignore for Midori (Spring Boot + Android)
+# ==========================================
+
+# Environment & Local Secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+*.key
+*.pem
+
+# Build Outputs
+Backend_Midori/target/
+Midori/build/
+Midori/app/build/
+Midori/.gradle/
+Midori/.kotlin/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+!Midori/gradle/wrapper/gradle-wrapper.jar
+
+# Android Local Config & Keystores
+Midori/local.properties
+local.properties
+*.jks
+*.keystore
+
+# IDE & Editor Files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+captures/
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+desktop.ini

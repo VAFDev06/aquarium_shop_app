@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Midori</string>
+    <string name="hello_blank_fragment">Hello</string>
+    <string name="label_hotel">Hotel</string>
+    <string name="label_room_number">Room Number</string>
+    <string name="label_guest_name">Guest Name</string>
+    <string name="label_guest_phone">Guest Phone</string>
+    <string name="label_save">Save</string>
+    <string name="label_cancel">Cancel</string>
+    <string name="label_order_id">Order ID</string>
+    <string name="label_total">Total</string>
+    <string name="label_status">Status</string>
+    <string name="label_pending">Pending</string>
+    <string name="label_confirmed">Confirmed</string>
+    <string name="label_shipping">Shipping</string>
+    <string name="label_preparing">Preparing</string>
+    <string name="label_delivering">Delivering</string>
+    <string name="label_delivered">Delivered</string>
+    <string name="label_delivered_reception">Delivered to Reception</string>
+    <string name="label_completed">Completed</string>
+    <string name="label_cancelled">Cancelled</string>
+    <string name="label_logout">Logout</string>
+    <string name="label_profile">Profile</string>
+    <string name="label_language">Language</string>
+    <string name="label_staff_orders">Staff Orders</string>
+    <string name="label_staff_dashboard">Staff Operations</string>
+    <string name="label_claim_order">Claim Order</string>
+    <string name="label_start_preparing">Start Preparing</string>
+    <string name="label_ai_scan">AI Scan</string>
+    <string name="label_order_items">Order Items</string>
+    <string name="label_all_orders">All Orders</string>
+    <string name="label_my_orders">My Orders</string>
+    <string name="label_new_orders">New Orders</string>
+    <string name="label_admin_dashboard">Admin Management</string>
+    <string name="greeting_staff">Hello, %1$s</string>
+    <string name="msg_no_orders">No orders found</string>
+    <string name="msg_loading">Loading...</string>
+    <string name="msg_error">An error occurred</string>
+    <string name="msg_recognizing">AI is recognizing product...</string>
+    <string name="msg_no_product_found">No matching product found</string>
+</resources>

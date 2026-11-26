@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+
+    <application
+            android:name=".App"
+            android:allowBackup="true"
+            android:usesCleartextTraffic="true"
+            android:dataExtractionRules="@xml/data_extraction_rules"
+            android:fullBackupContent="@xml/backup_rules"
+            android:icon="@mipmap/ic_launcher"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:supportsRtl="true"
+            android:theme="@style/Theme.DACS3">
+        <activity
+                android:name=".ui.auth.SplashActivity"
+                android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.auth.LoginActivity" />
+
+        <activity android:name=".ui.auth.RegisterActivity" />
+        <activity android:name=".ui.home.HomeActivity" /><activity
+            android:name=".ui.profile.EditProfileActivity"
+            android:exported="false" />
+        <activity android:name=".ui.order.OrderHistoryActivity" />
+        <activity android:name=".ui.order.OrderDetailActivity" />
+        <activity android:name=".ui.cart.CartActivity" />
+        <activity android:name=".ui.checkout.CheckoutActivity" />
+        <activity
+                android:name=".ui.checkout.AddressSelectionActivity"
+                android:exported="false" />
+        <activity android:name=".ui.checkout.AddEditAddressActivity"/>
+        <activity android:name=".ui.profile.ChangePasswordActivity"/>
+        <activity android:name=".ui.staff.StaffDashboardActivity" />
+        <activity android:name=".ui.staff.StaffOrderListActivity" />
+        <activity android:name=".ui.staff.StaffOrderDetailActivity" />
+        <activity android:name=".ui.admin.AdminDashboardActivity" />
+        <activity android:name=".ui.admin.AdminStatisticsActivity" />
+        <activity android:name=".ui.admin.AdminHotelManagementActivity" />
+        <activity android:name=".ui.admin.AdminStaffManagementActivity" />
+        <activity android:name=".ui.admin.AdminUserManagementActivity" />
+        <activity android:name=".ui.admin.AdminBlogManagementActivity" />
+        <activity android:name=".ui.admin.AdminProductManagementActivity" />
+        <activity android:name=".ui.admin.AdminCategoryManagementActivity" />
+        <activity android:name=".ui.admin.AdminConversationListActivity" />
+        <activity android:name=".ui.admin.AdminChatActivity" />
+
+    </application>
+
+</manifest>

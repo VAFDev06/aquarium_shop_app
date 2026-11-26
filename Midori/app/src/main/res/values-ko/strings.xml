@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Midori</string>
+    <string name="hello_blank_fragment">안녕하세요</string>
+    <string name="label_hotel">호텔</string>
+    <string name="label_room_number">객실 번호</string>
+    <string name="label_guest_name">고객명</string>
+    <string name="label_guest_phone">전화번호</string>
+    <string name="label_save">저장</string>
+    <string name="label_cancel">취소</string>
+    <string name="label_order_id">주문 번호</string>
+    <string name="label_total">총액</string>
+    <string name="label_status">상태</string>
+    <string name="label_pending">대기 중</string>
+    <string name="label_confirmed">확인됨</string>
+    <string name="label_shipping">배송 중</string>
+    <string name="label_preparing">준비 중</string>
+    <string name="label_delivering">배달 중</string>
+    <string name="label_delivered">배달 완료</string>
+    <string name="label_delivered_reception">프론트 데스크 전달 완료</string>
+    <string name="label_completed">완료됨</string>
+    <string name="label_cancelled">취소됨</string>
+    <string name="label_logout">로그아웃</string>
+    <string name="label_profile">프로필</string>
+    <string name="label_language">언어</string>
+    <string name="label_staff_orders">직원 주문</string>
+    <string name="label_staff_dashboard">직원 업무</string>
+    <string name="label_claim_order">주문 접수</string>
+    <string name="label_start_preparing">준비 시작</string>
+    <string name="label_ai_scan">AI 스캔</string>
+    <string name="label_order_items">주문 항목</string>
+    <string name="label_all_orders">전체 주문</string>
+    <string name="label_my_orders">내 주문</string>
+    <string name="label_new_orders">신규 주문</string>
+    <string name="label_admin_dashboard">관리자 관리</string>
+    <string name="greeting_staff">안녕하세요, %1$s님</string>
+    <string name="msg_no_orders">주문 내역이 없습니다</string>
+    <string name="msg_loading">로딩 중...</string>
+    <string name="msg_error">오류가 발생했습니다</string>
+    <string name="msg_recognizing">AI가 상품을 인식하고 있습니다...</string>
+    <string name="msg_no_product_found">일치하는 상품이 없습니다</string>
+</resources>

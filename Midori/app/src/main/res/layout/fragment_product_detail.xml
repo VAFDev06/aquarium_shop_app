@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F5F5F5"
+        tools:context=".ui.home.ProductDetailFragment">
+
+    <!-- PRODUCT DETAIL CONTENT -->
+
+    <androidx.core.widget.NestedScrollView
+            android:id="@+id/scrollView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/bottomActionBar">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+            <!-- 1. PRODUCT INFORMATION -->
+            <include
+                    android:id="@+id/layoutInfo"
+                    layout="@layout/layout_detail_info" />
+
+            <!-- 2. PRODUCT DESCRIPTION -->
+            <include
+                    android:id="@+id/layoutDescription"
+                    layout="@layout/layout_detail_description" />
+
+            <!-- 3. PRODUCT REVIEWS -->
+            <include
+                    android:id="@+id/layoutReviews"
+                    layout="@layout/layout_detail_reviews" />
+
+            <View
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+    <!-- BOTTOM ACTION BAR -->
+    <LinearLayout
+            android:id="@+id/bottomActionBar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:orientation="horizontal"
+            android:background="@android:color/white"
+            android:elevation="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+
+        <!-- QUANTITY SELECTOR & AVAILABLE STOCK -->
+        <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:background="#E8F5E9"
+                android:gravity="center"
+                android:paddingHorizontal="8dp">
+
+            <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                <!-- DECREASE -->
+                <TextView
+                        android:id="@+id/btnDecreaseQty"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:text="-"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:textColor="#757575"
+                        android:background="#F5F5F5"
+                        android:clickable="true"
+                        android:focusable="true"/>
+
+                <!-- CURRENT QUANTITY -->
+                <EditText
+                        android:id="@+id/etCurrentQuantity"
+                        android:layout_width="48dp"
+                        android:layout_height="30dp"
+                        android:background="#FFFFFF"
+                        android:text="1"
+                        android:inputType="number"
+                        android:maxLength="4"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#212121"
+                        android:gravity="center"
+                        android:selectAllOnFocus="true"
+                        android:imeOptions="actionDone"/>
+
+                <!-- INCREASE -->
+                <TextView
+                        android:id="@+id/btnIncreaseQty"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:text="+"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:textColor="#212121"
+                        android:background="#F5F5F5"
+                        android:clickable="true"
+                        android:focusable="true"/>
+
+            </LinearLayout>
+
+            <TextView
+                    android:id="@+id/tvAvailableStock"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Available: 0"
+                    android:textColor="#2E7D32"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="2dp"/>
+
+        </LinearLayout>
+
+
+        <!-- DIVIDER -->
+        <View
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:layout_marginVertical="8dp"
+                android:background="#E0E0E0"/>
+
+
+        <!-- ADD TO CART -->
+        <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAddToCart"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="Add to Cart"
+                android:textColor="#2E7D32"
+                android:textSize="13sp"
+                android:textAllCaps="false"
+                app:backgroundTint="#E8F5E9"
+                app:rippleColor="#22000000"
+                app:cornerRadius="0dp"
+                app:icon="@drawable/ic_giohang"
+                app:iconTint="#2E7D32"
+                app:iconGravity="textStart"
+                app:iconPadding="4dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"/>
+
+
+        <!-- BUY NOW -->
+        <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBuyNow"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="Buy Now"
+                android:textColor="@android:color/white"
+                android:textSize="13sp"
+                android:textAllCaps="false"
+                app:rippleColor="#22000000"
+                app:backgroundTint="#177E1A"
+                app:cornerRadius="0dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
